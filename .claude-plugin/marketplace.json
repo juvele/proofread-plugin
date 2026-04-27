@@ -1,0 +1,13 @@
+{
+  "name": "jukka-plugins",
+  "owner": {
+    "name": "Jukka Lehtinen"
+  },
+  "plugins": [
+    {
+      "name": "proofread-plugin",
+      "source": "./",
+      "description": "Learning project: bilingual (Finnish/English) proofreading skill. In active development."
+    }
+  ]
+}

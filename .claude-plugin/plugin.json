@@ -1,0 +1,9 @@
+{
+  "name": "proofread-plugin",
+  "version": "0.1.0",
+  "description": "Learning project: proofreads Finnish and English text for grammar and typo errors. In active development, errors may occur, manual review required.",
+  "author": {
+    "name": "Jukka Lehtinen"
+  },
+  "keywords": ["proofreading", "journalism", "finnish", "english", "learning-project"]
+}
